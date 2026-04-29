@@ -180,7 +180,13 @@ function main() {
     const postType = getTag(item, "wp:post_type");
     const status = getTag(item, "wp:status");
 
-    if (postType !== "post" || status !== "publish") {
+    const creator = getTag(item, "dc:creator");
+
+    if (
+      postType !== "post" ||
+      !["publish", "draft"].includes(status) ||
+      creator !== "calebdonegan"
+    ) {
       continue;
     }
 
@@ -207,6 +213,8 @@ function main() {
       filename,
       link,
       categories,
+      status,
+      creator,
       excerpt,
       images,
       meta,
@@ -232,6 +240,8 @@ function main() {
       filename: post.filename,
       imageCount: post.images.length,
       categories: post.categories,
+      status: post.status,
+      creator: post.creator,
       wordpress_url: post.link,
     })),
   };

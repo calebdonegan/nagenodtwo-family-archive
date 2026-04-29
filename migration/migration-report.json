@@ -1,0 +1,268 @@
+{
+  "source": "/Users/calebdonegan/Documents/Codex/nagenodtwo-family-archive/build-a-private-family-archive-website/migration/wordpress-export.xml",
+  "generatedAt": "2026-04-29T21:03:45.470Z",
+  "postCount": 20,
+  "mediaUrlCount": 1003,
+  "posts": [
+    {
+      "id": "5",
+      "title": "Dude!",
+      "date": "2016-10-07",
+      "filename": "2016-10-07-dude.mdx",
+      "imageCount": 0,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "publish",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/2016/10/07/dude/"
+    },
+    {
+      "id": "10",
+      "title": "Welcome, Ethan",
+      "date": "2016-11-15",
+      "filename": "2016-11-15-welcome-ethan.mdx",
+      "imageCount": 31,
+      "categories": [
+        "General"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=10"
+    },
+    {
+      "id": "45",
+      "title": ".5 years - so far so good",
+      "date": "2017-05-15",
+      "filename": "2017-05-15-5-years-so-far-so-good.mdx",
+      "imageCount": 151,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=45"
+    },
+    {
+      "id": "205",
+      "title": "1 year old going on 10",
+      "date": "2017-11-15",
+      "filename": "2017-11-15-1-year-old-going-on-10.mdx",
+      "imageCount": 58,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=205"
+    },
+    {
+      "id": "270",
+      "title": "542 days, 13,008 hours, 780,480 minutes",
+      "date": "2018-05-15",
+      "filename": "2018-05-15-542-days-13008-hours-780480-minutes.mdx",
+      "imageCount": 50,
+      "categories": [
+        "General"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=270"
+    },
+    {
+      "id": "352",
+      "title": "2",
+      "date": "2018-11-15",
+      "filename": "2018-11-15-2.mdx",
+      "imageCount": 49,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=352"
+    },
+    {
+      "id": "407",
+      "title": "6 months later...",
+      "date": "2019-05-15",
+      "filename": "2019-05-15-6-months-later.mdx",
+      "imageCount": 40,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=407"
+    },
+    {
+      "id": "452",
+      "title": "3 years old",
+      "date": "2019-11-15",
+      "filename": "2019-11-15-3-years-old.mdx",
+      "imageCount": 69,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=452"
+    },
+    {
+      "id": "529",
+      "title": "3.5",
+      "date": "2020-05-15",
+      "filename": "2020-05-15-3-5.mdx",
+      "imageCount": 45,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=529"
+    },
+    {
+      "id": "581",
+      "title": "Quatro",
+      "date": "2020-11-15",
+      "filename": "2020-11-15-quatro.mdx",
+      "imageCount": 39,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=581"
+    },
+    {
+      "id": "621",
+      "title": "4.5",
+      "date": "2021-04-15",
+      "filename": "2021-04-15-4-5.mdx",
+      "imageCount": 43,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=621"
+    },
+    {
+      "id": "666",
+      "title": "Fiver",
+      "date": "2021-11-15",
+      "filename": "2021-11-15-fiver.mdx",
+      "imageCount": 46,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=666"
+    },
+    {
+      "id": "714",
+      "title": "Five and a half",
+      "date": "2022-05-15",
+      "filename": "2022-05-15-five-and-a-half.mdx",
+      "imageCount": 57,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=714"
+    },
+    {
+      "id": "784",
+      "title": "Six",
+      "date": "2022-11-15",
+      "filename": "2022-11-15-six.mdx",
+      "imageCount": 46,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=784"
+    },
+    {
+      "id": "843",
+      "title": "Six and a half",
+      "date": "2023-05-15",
+      "filename": "2023-05-15-six-and-a-half.mdx",
+      "imageCount": 44,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=843"
+    },
+    {
+      "id": "8881",
+      "title": "Seven",
+      "date": "2023-11-15",
+      "filename": "2023-11-15-seven.mdx",
+      "imageCount": 65,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=8881"
+    },
+    {
+      "id": "28064",
+      "title": "Seven & a Half",
+      "date": "2024-05-15",
+      "filename": "2024-05-15-seven-a-half.mdx",
+      "imageCount": 50,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=28064"
+    },
+    {
+      "id": "28066",
+      "title": "Ocho",
+      "date": "2024-11-15",
+      "filename": "2024-11-15-ocho.mdx",
+      "imageCount": 50,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=28066"
+    },
+    {
+      "id": "28178",
+      "title": "8.5",
+      "date": "2025-05-15",
+      "filename": "2025-05-15-8-5.mdx",
+      "imageCount": 41,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=28178"
+    },
+    {
+      "id": "36149",
+      "title": "Niner",
+      "date": "2025-11-15",
+      "filename": "2025-11-15-niner.mdx",
+      "imageCount": 29,
+      "categories": [
+        "Uncategorized"
+      ],
+      "status": "draft",
+      "creator": "calebdonegan",
+      "wordpress_url": "https://nagenodtwo.com/?p=36149"
+    }
+  ]
+}
