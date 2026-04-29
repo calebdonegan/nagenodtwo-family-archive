@@ -68,14 +68,14 @@ async function main() {
     const destination = path.join(uploadsDir, relativePath);
     const publicUrl = `/uploads/wordpress/${relativePath}`;
 
-    mapping[url] = publicUrl;
-
     if (fs.existsSync(destination)) {
+      mapping[url] = publicUrl;
       continue;
     }
 
     try {
       await download(url, destination);
+      mapping[url] = publicUrl;
       console.log(`[${index + 1}/${urls.length}] downloaded ${url}`);
     } catch (error) {
       failures.push({ url, error: error.message });

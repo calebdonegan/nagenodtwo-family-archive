@@ -133,6 +133,18 @@ function extractImageUrls(html) {
   return [...urls];
 }
 
+function extractMediaUrls(html) {
+  const urls = new Set(extractImageUrls(html));
+  const mediaRegex = /<(?:video|source)[^>]+src=["']([^"']+\.(?:mov|mp4|m4v|webm))["'][^>]*>/gi;
+  let match;
+
+  while ((match = mediaRegex.exec(html))) {
+    urls.add(decodeEntities(match[1]));
+  }
+
+  return [...urls];
+}
+
 function toExcerpt(excerpt, content) {
   const plain = decodeEntities(excerpt || content)
     .replace(/<[^>]+>/g, " ")
@@ -198,12 +210,13 @@ function main() {
     const rawContent = getTag(item, "content:encoded");
     const content = normalizeWordPressContent(rawContent);
     const images = extractImageUrls(rawContent);
+    const media = extractMediaUrls(rawContent);
     const categories = getCategories(item);
     const excerpt = toExcerpt(getTag(item, "excerpt:encoded"), content);
     const meta = getPostMeta(item);
     const filename = uniqueFilename(`${date}-${slugify(slug || title)}.mdx`, usedFilenames);
 
-    images.forEach((image) => mediaUrls.add(image));
+    media.forEach((url) => mediaUrls.add(url));
 
     posts.push({
       id,
