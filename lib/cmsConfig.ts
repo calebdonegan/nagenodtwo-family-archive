@@ -46,4 +46,7 @@ collections:
         name: body
         widget: markdown
         required: false
+        modes:
+          - raw
+        default_mode: raw
 `;
