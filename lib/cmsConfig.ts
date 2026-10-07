@@ -33,15 +33,16 @@ collections:
         name: excerpt
         widget: text
         required: false
-      - label: Images
+      - label: Photo Gallery
         name: images
-        widget: list
+        widget: image
         required: false
-        summary: "{{fields.image}}"
-        field:
-          label: Image
-          name: image
-          widget: image
+        hint: Upload or select multiple images at once for this post gallery.
+        allow_multiple: true
+        media_library:
+          config:
+            multiple: true
+            max_files: 200
       - label: Body
         name: body
         widget: markdown
